@@ -1,1 +1,1 @@
-Toni lamer, skid bisa nya rename doang sksksksk
+Thanks To : Nguyencoder https://github.com/hngocuyen for obfuscator code
